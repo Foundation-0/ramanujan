@@ -1,0 +1,6 @@
+name = "b3_depth2_variety"
+version = "0.1.0"
+defaultTargets = ["B3Variety"]
+
+[[lean_lib]]
+name = "B3Variety"
