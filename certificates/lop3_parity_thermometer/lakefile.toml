@@ -1,0 +1,6 @@
+name = "lop3_parity"
+version = "0.1.0"
+defaultTargets = ["Lop3Parity"]
+
+[[lean_lib]]
+name = "Lop3Parity"
